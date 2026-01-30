@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKBMOMENTUM</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#111;color:white}
+
+/* ระบบหน้า */
+.page{display:none;min-height:100vh;padding:20px;animation:fade .4s}
+.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1}}
+
+.logo{
+  width:180px;
+  display:block;
+  margin:20px auto;
+  border-radius:25px;
+  box-shadow:0 0 40px hotpink;
+}
+
+/* ปุ่ม */
+.btn{
+  padding:12px 24px;
+  border:none;
+  border-radius:16px;
+  background:linear-gradient(135deg,#ff5fa2,#7a003c);
+  color:white;
+  box-shadow:0 0 20px rgba(255,105,180,.6);
+  display:block;
+  margin:10px auto;
+}
+
+nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* การ์ดสมาชิก */
+.card{
+  background:linear-gradient(135deg,#ff6fb1,#7a003c);
+  padding:15px;
+  border-radius:22px;
+  margin:12px 0;
+  box-shadow:0 0 25px rgba(255,105,180,.6);
+  display:flex;
+  gap:15px;
+  align-items:center;
+  cursor:pointer;
+}
+
+.card img{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center 20%;
+  border:3px solid white;
+}
+
+/* ป้ายตำแหน่ง */
+.badge{
+  font-size:.7rem;
+  padding:4px 10px;
+  border-radius:10px;
